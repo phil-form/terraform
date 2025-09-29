@@ -1,0 +1,11 @@
+Exemple de structure:
+.
+├── modules
+│   ├── network
+│   ├── compute
+│   └── db
+├── envs
+│   ├── dev
+│   │   └── main.tf (compose modules)
+│   └── prod
+└── README.md

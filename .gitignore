@@ -1,0 +1,10 @@
+.idea/*
+localstack-volume/*
+
+.terraform/*
+**/.terraform/*
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+
